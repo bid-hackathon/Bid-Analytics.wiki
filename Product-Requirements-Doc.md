@@ -22,18 +22,18 @@ A small vendor using the tool directly, with no account. Example persona: a two-
 Hackathon bar: the "two guys with a truck" persona gets a believable, relevant, map-based list of open bids, including long-tail local ones.
 ## User Experience
 1. Guided intake (no blank page). Optional prompts answered in plain language:
-     ◦ What kind of work do you do? (tappable example chips: paving, landscaping, janitorial, snow removal, etc.)
-     ◦ Where do you work, and how far will you travel?
-1. 1.     ◦ Who have you done work for? (last job or typical customer, public or private)
-1. 1.     ◦ Anything that makes you stand out? (e.g., women-owned, minority-owned, veteran-owned, licensed and bonded)
-1. 1.     ◦ Escape hatch: "Skip, just paste your website."
-1. 1. 2. Enrichment. A live progress view while the agent researches the business, infers services and NAICS codes, checks certifications and sets the service area.
-1. 1. 3. Confirm profile. A card with services, NAICS codes, certifications and a service-area radius on a map. Every field can be edited, and one "Looks right" button confirms.
-1. 1. 4. Results. A split view with a map and a list. Each bid shows the agency, title, deadline and a one-line "why this matched" (e.g., "matches your NAICS code, 12 miles away, closes in 9 days"). Filters for distance and deadline.
-1. 1. 5. Bid detail. Summary, requirements, the contact named in the bid, a source link, and a "Get help winning this" button.
-1. 1. 6. Handoff. No account. Phone number required (many vendors communicate by text only); email optional. Sends the client the vendor profile plus the selected bid as a warm, pre-qualified lead, delivered directly by email or text (the client uses no CRM).
-Scope and Approach
-Geography: Washington, Oregon and Idaho (the client's market).
+* What kind of work do you do? (tappable example chips: paving, landscaping, janitorial, snow removal, etc.)
+* Where do you work, and how far will you travel?
+2. Who have you done work for? (last job or typical customer, public or private)
+* Anything that makes you stand out? (e.g., women-owned, minority-owned, veteran-owned, licensed and bonded)
+* Escape hatch: "Skip, just paste your website."
+3. Enrichment. A live progress view while the agent researches the business, infers services and NAICS codes, checks certifications and sets the service area.
+4. Confirm profile. A card with services, NAICS codes, certifications and a service-area radius on a map. Every field can be edited, and one "Looks right" button confirms.
+5. Results. A split view with a map and a list. Each bid shows the agency, title, deadline and a one-line "why this matched" (e.g., "matches your NAICS code, 12 miles away, closes in 9 days"). Filters for distance and deadline.
+6. Bid detail. Summary, requirements, the contact named in the bid, a source link, and a "Get help winning this" button.
+7. Handoff. No account. Phone number required (many vendors communicate by text only); email optional. Sends the client the vendor profile plus the selected bid as a warm, pre-qualified lead, delivered directly by email or text (the client uses no CRM).
+## Scope and Approach
+### Geography: Washington, Oregon and Idaho (the client's market).
 Sources:
 • Federal: SAM.gov.
 • State: each state's main procurement portal.
@@ -49,14 +49,14 @@ Out of Scope for Hackathon
 • Drafting outreach to decision-makers
 • User accounts and saved searches
 • Real-time alerts
-Expansions / Development Areas
+## Expansions / Development Areas
 • Pre-built bid database: a scheduled (e.g., daily) async crawl fills an internal bid database. Queries hit the database for near-instant results, with a "last checked" date per bid. The database becomes a growing moat.
 • Decision-maker identification: use public records, agency staff directories and LinkedIn to identify the procurement lead and their contact details.
 • Outreach drafting: a first-touch message to the identified decision-maker.
 • Alerts: notify vendors when new matching bids appear.
 • Accounts and saved profiles.
 • Geographic expansion beyond the Pacific Northwest.
-Resolved Questions
+## Resolved Questions
 • Lead handoff: phone required, email optional, profile plus selected bid sent straight to the client (no CRM).
 • Test counties: King, Snohomish and Pierce in Western Washington.
 • Runtime search: registry plus a parallel open-web agent.
